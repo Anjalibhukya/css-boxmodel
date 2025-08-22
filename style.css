@@ -3,6 +3,7 @@
 height: 600px;
 display:flex;
 padding-left: 0px;
+margin-left: 0px;
 }
 .child-1{
     display:inline-block;
